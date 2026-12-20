@@ -1,0 +1,7 @@
+{
+  "name": "mxzrbz-safari-relay-netlify",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Netlify Edge Function relay for Safari-compatible mxzrbz video pages"
+}
